@@ -2,8 +2,12 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Book b1 = new Book(1, "Java", "James");
+        Library library = new Library();
 
-        b1.displayBook();
+        Book b1 = new Book(1, "Java", "James");
+        Book b2 = new Book(2, "Python", "Guido");
+
+        library.addBook(b1);
+        library.addBook(b2);
     }
 }
